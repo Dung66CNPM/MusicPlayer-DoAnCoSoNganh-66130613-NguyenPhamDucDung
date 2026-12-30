@@ -12,12 +12,13 @@
 - Thiết bị âm thanh đầu ra
 
 ## Hướng dẫn chạy và sử dụng ứng dụng
-1. Tải mã nguồn hoặc bản build về máy, chuột phải vào thư mục đuôi .ZIP -> properties tích vào ô unlock -> Ok  và giải nén.
-2. Mở solution/dự án trong Visual Studio, khôi phục gói NuGet (NAudio) sau đó Build Solution, sau đó nhấn F7 để chạy ứng dụng.
-3. Ở lần khởi chạy đầu tiên, 3 thư viện sẽ được sinh ra ở trạng thái trống (không có sẵn ca sĩ hay bài hát, phải  sau khi chạy chương trình vào các thư mục tự sinh ra ).
-4. Tải ảnh ca sĩ vào folder artists, ảnh đĩa nhạc vào folder backgrounds và các bài hát yêu thích ở 3 định dạng .mp3, .wav, .flac và folder music.
-5. **Thêm ca sĩ:** Vào **+ Thêm ca sĩ**, nhập tên ca sĩ và chọn ảnh đại diện (đây là bước bắt buộc trước khi thêm bài hát) sau đó lưu.
-6. **Thêm bài hát:** Thêm tệp âm thanh (.mp3, .wav, .flac) trong folder music và ảnh nền đĩa trong folder backgrounds vào hồ sơ ca sĩ.
+1. Tải mã nguồn hoặc bản build về máy, chuột phải vào thư mục đuôi .ZIP -> properties -> tích vào ô Unblock -> Ok -> giải nén.
+2. Mở solution/dự án trong Visual Studio, khôi phục gói NuGet (NAudio), Build Solution (F7), sau đó nhấn F5 để chạy ứng dụng.
+3. Ở lần khởi chạy đầu tiên, 3 thư mục sẽ được sinh ra ở trạng thái trống (không có sẵn ca sĩ, ảnh đĩa hay bài hát).
+4. Tải ảnh ca sĩ vào folder artists, ảnh đĩa nhạc vào folder backgrounds và các bài hát yêu thích ở 3 định dạng .mp3, .wav, .flac vào folder music (Lưu ý: phải đặt tên bài hát như sau: "Tên bài hát" - "Tên ca sĩ").
+5. **Thêm ca sĩ:** Vào trang chủ (Ca sĩ) chọn **+ Thêm ca sĩ**, nhập tên ca sĩ và chọn ảnh đại diện (đây là bước bắt buộc trước khi thêm bài hát) sau đó lưu.
+**Lưu ý:** Phải thêm ca sĩ trước khi thêm bài hát, nếu không thêm ca sĩ trước sẽ không thêm được bài hát (Nếu ca sĩ vô danh thì đặt tên ca sĩ là "Ca sĩ vô danh").
+6. **Thêm bài hát:** Bấm vào ca sĩ mà bạn muốn thêm bài hát, chọn tệp âm thanh (.mp3, .wav, .flac) trong folder music và ảnh nền đĩa trong folder backgrounds vào hồ sơ ca sĩ.
 7. **Phát nhạc & tùy chỉnh:** Mở trình phát nhạc để phát/tạm dừng, tua, chỉnh âm lượng; bấm nút bánh răng ở góc dưới bên phải để chỉnh **Tốc độ phát**, **Tự động chuyển bài**, **Lặp lại** và **Chọn ảnh đĩa**.
 
 ## Phím tắt & lưu ý dữ liệu
